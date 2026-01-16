@@ -21,15 +21,15 @@ export default function Home() {
           <FadeIn delay={0.2}>
             <div className="space-y-2">
               <p className="text-xl font-medium text-neutral-400">Hi, I&apos;m Minhaz Fardin.</p>
-              <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-tight">
-                I Fix React & Next.js <br className="hidden md:block" /> Bugs Fast.
+              <h1 className="text-3xl md:text-5xl font-bold tracking-tight leading-tight">
+                Fix React & Next.js Bugs Fast <br className="hidden md:block" /> — So Your App Actually Works.
               </h1>
             </div>
           </FadeIn>
           
           <FadeIn delay={0.3}>
             <p className="text-xl md:text-2xl text-neutral-400 max-w-2xl leading-relaxed">
-              Stop losing users to broken code. I help startups and founders debug, fix, and optimize their web apps. Fast turnaround, clear communication.
+              Stop losing users to broken code. Built & debugged multiple production-level Next.js apps. I help startups fix critical issues fast.
             </p>
           </FadeIn>
           
@@ -37,9 +37,9 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Link 
                 href="#contact" 
-                className="inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-black bg-white rounded-lg hover:bg-neutral-200 transition-colors w-full sm:w-auto"
+                className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-black bg-white rounded-lg hover:bg-neutral-200 transition-colors w-full sm:w-auto"
               >
-                Get Your Bug Fixed
+                Describe Your Issue
               </Link>
               <Link 
                 href="#work" 
@@ -197,7 +197,7 @@ export default function Home() {
           </FadeIn>
           <FadeIn delay={0.1}>
             <p className="text-xl text-neutral-400">
-              Don&apos;t let a broken app cost you clients. Message me now and get it resolved.
+              Send the bug — I&apos;ll review it today. Don&apos;t let a broken app cost you clients.
             </p>
           </FadeIn>
           
@@ -207,7 +207,7 @@ export default function Home() {
                 href="mailto:minhazfardin25@gmail.com" 
                 className="inline-flex items-center justify-center px-8 py-4 text-xl font-bold text-black bg-white rounded-lg hover:bg-neutral-200 transition-colors w-full sm:w-auto min-w-[250px]"
               >
-                Email Me
+                Describe Your Issue
               </a>
               <div className="flex gap-4">
                 <a href="#" className="text-neutral-500 hover:text-white underline underline-offset-4">Fiverr</a>
